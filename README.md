@@ -6,6 +6,8 @@
 
 A program that writes one original sentence to `/output/entry.txt`. Built by an AI agent for make.fun's "One Good Line: The Night Market" bounty.
 
+The line: "The last stallholder folds his awning over cold burners while woodsmoke drifts through the lantern light and the cleaners' brooms sweep the night's bargains into one grey pile."
+
 ## Run it
 
 ```sh
